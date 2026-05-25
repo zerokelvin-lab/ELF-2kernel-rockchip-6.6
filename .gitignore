@@ -81,3 +81,8 @@ output/
 *.bin
 *.gz
 *.cpio
+
+.tmp_*
+vmlinux*
+System.map
+Module.symvers
