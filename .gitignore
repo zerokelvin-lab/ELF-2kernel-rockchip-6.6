@@ -1,0 +1,83 @@
+out/
+build/
+output/
+rockdev/
+rootfs/
+
+*.o
+*.a
+*.so
+*.ko
+*.mod
+*.cmd
+*.tmp
+*.img
+*.bin
+*.dtb
+*.dtbo
+
+# Kernel build artifacts
+vmlinux
+vmlinux.o
+System.map
+Module.symvers
+
+*.o
+*.o.cmd
+*.ko
+*.ko.cmd
+*.a
+*.s
+*.su
+*.mod
+*.mod.c
+*.order
+*.symvers
+
+# Build directories
+out/
+build/
+output/
+
+# Device tree
+*.dtb
+*.dtbo
+
+# Images
+*.img
+*.bin
+*.gz
+*.cpio
+
+# Kernel build artifacts
+vmlinux
+vmlinux.o
+System.map
+Module.symvers
+
+*.o
+*.o.cmd
+*.ko
+*.ko.cmd
+*.a
+*.s
+*.su
+*.mod
+*.mod.c
+*.order
+*.symvers
+
+# Build directories
+out/
+build/
+output/
+
+# Device tree
+*.dtb
+*.dtbo
+
+# Images
+*.img
+*.bin
+*.gz
+*.cpio
